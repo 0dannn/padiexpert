@@ -1,0 +1,178 @@
+{
+    "GEJALA": {
+        "G01": {
+            "nama": "Bercak kuning sampai putih pada pinggir daun",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G01"
+        },
+        "G02": {
+            "nama": "Daun mengering dan melipat",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G02"
+        },
+        "G03": {
+            "nama": "Pertumbuhan tanaman terhambat (kerdil)",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G03"
+        },
+        "G04": {
+            "nama": "Daun berwarna kuning oranye",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G04"
+        },
+        "G05": {
+            "nama": "Jumlah anakan berkurang",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G05"
+        },
+        "G06": {
+            "nama": "Bercak belah ketupat pada daun",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G06"
+        },
+        "G07": {
+            "nama": "Pangkal malai membusuk dan patah",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G07"
+        },
+        "G08": {
+            "nama": "Malai hampa (tidak berisi)",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G08"
+        },
+        "G09": {
+            "nama": "Bercak coklat berbentuk oval pada daun",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G09"
+        },
+        "G10": {
+            "nama": "Bercak pada gabah",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G10"
+        },
+        "G11": {
+            "nama": "Bercak keabu-abuan pada pelepah daun",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G11"
+        },
+        "G12": {
+            "nama": "Bercak membesar dan menyatu",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G12"
+        },
+        "G13": {
+            "nama": "Daun layu seperti tersiram air panas",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G13"
+        },
+        "G14": {
+            "nama": "Muncul jamur seperti kapas putih pada area infeksi",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G14"
+        },
+        "G15": {
+            "nama": "Daun pucat",
+            "gambar": "https://placehold.co/600x400/4CAF50/FFFFFF?text=Gejala+G15"
+        }
+    },
+    "PENYAKIT": {
+        "P01": {
+            "nama": "Hawar Daun Bakteri (Bacterial Leaf Blight)",
+            "solusi": "Gunakan varietas tahan (seperti Inpari 32), atur jarak tanam agar tidak terlalu rapat, hindari penggenangan air terus-menerus, dan aplikasikan bakterisida berbahan aktif tembaga."
+        },
+        "P02": {
+            "nama": "Tungro",
+            "solusi": "Kendalikan populasi vektor wereng hijau dengan insektisida sistemik, cabut dan musnahkan tanaman yang terinfeksi, serta lakukan pergiliran varietas yang tahan wereng."
+        },
+        "P03": {
+            "nama": "Busuk Leher / Blast (Neck Blast)",
+            "solusi": "Hindari pemupukan Nitrogen (Urea) yang berlebihan pada satu waktu, gunakan sistem tanam jajar legowo, dan semprotkan fungisida sistemik pada fase bunting serta awal berbunga."
+        },
+        "P04": {
+            "nama": "Bercak Coklat (Brown Spot)",
+            "solusi": "Perbaiki kesuburan tanah dengan pemupukan berimbang (NPK yang cukup), pastikan irigasi lancar, dan gunakan benih bersertifikat bebas patogen."
+        },
+        "P05": {
+            "nama": "Hawar Pelepah Daun (Sheath Blight)",
+            "solusi": "Kurangi tingkat kelembaban area sawah dengan menjarangkan jarak tanam, hentikan pemberian pupuk N saat gejala muncul, dan aplikasikan fungisida berbahan aktif difenokonazol."
+        }
+    },
+    "ATURAN": [
+        {
+            "kode": "R01",
+            "gejala": "G01",
+            "penyakit": "P01",
+            "cf_pakar": 0.8
+        },
+        {
+            "kode": "R02",
+            "gejala": "G02",
+            "penyakit": "P01",
+            "cf_pakar": 0.6
+        },
+        {
+            "kode": "R03",
+            "gejala": "G13",
+            "penyakit": "P01",
+            "cf_pakar": 0.9
+        },
+        {
+            "kode": "R04",
+            "gejala": "G03",
+            "penyakit": "P02",
+            "cf_pakar": 0.7
+        },
+        {
+            "kode": "R05",
+            "gejala": "G04",
+            "penyakit": "P02",
+            "cf_pakar": 0.9
+        },
+        {
+            "kode": "R06",
+            "gejala": "G05",
+            "penyakit": "P02",
+            "cf_pakar": 0.6
+        },
+        {
+            "kode": "R07",
+            "gejala": "G15",
+            "penyakit": "P02",
+            "cf_pakar": 0.5
+        },
+        {
+            "kode": "R08",
+            "gejala": "G06",
+            "penyakit": "P03",
+            "cf_pakar": 0.8
+        },
+        {
+            "kode": "R09",
+            "gejala": "G07",
+            "penyakit": "P03",
+            "cf_pakar": 0.9
+        },
+        {
+            "kode": "R10",
+            "gejala": "G08",
+            "penyakit": "P03",
+            "cf_pakar": 0.7
+        },
+        {
+            "kode": "R11",
+            "gejala": "G09",
+            "penyakit": "P04",
+            "cf_pakar": 0.8
+        },
+        {
+            "kode": "R12",
+            "gejala": "G10",
+            "penyakit": "P04",
+            "cf_pakar": 0.6
+        },
+        {
+            "kode": "R13",
+            "gejala": "G11",
+            "penyakit": "P05",
+            "cf_pakar": 0.7
+        },
+        {
+            "kode": "R14",
+            "gejala": "G12",
+            "penyakit": "P05",
+            "cf_pakar": 0.8
+        },
+        {
+            "kode": "R15",
+            "gejala": "G14",
+            "penyakit": "P05",
+            "cf_pakar": 0.6
+        }
+    ]
+}
